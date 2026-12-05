@@ -17,7 +17,7 @@ Every change you commit to `main` rebuilds and republishes the whole site automa
 | German CV | `cv/Sohrab_Rana_CV_German.tex` |
 | Intro, About (English and German), contact details, "open to work" badge | `src/content/profile.ts` |
 | Jobs (also the career chart) | `src/content/experience.ts` |
-| Projects (keep `featured: true` for the four strongest) | `src/content/projects.ts` |
+| Projects (keep `featured: true` for the strongest) | `src/content/projects.ts` |
 | Skills | `src/content/skills.ts` |
 | Education and certifications | `src/content/education.ts` |
 | Reference quotes | `src/content/references.ts` |
@@ -71,7 +71,7 @@ Every text on the site lives in `src/content/`. Components never need to change 
 | --- | --- |
 | Name, headline, intro, About text, German short profile, quick facts, email, links, "open to work" badge | `src/content/profile.ts` |
 | Work experience (also feeds the career chart in the hero) | `src/content/experience.ts` |
-| Projects (keep `featured: true` for the four strongest) | `src/content/projects.ts` |
+| Projects (keep `featured: true` for the strongest) | `src/content/projects.ts` |
 | Skills | `src/content/skills.ts` |
 | Education and certifications | `src/content/education.ts` |
 | Quotes from reference letters | `src/content/references.ts` |

@@ -1,7 +1,7 @@
 import type { Project, ProjectTag } from "./types";
 
 // Projects shown in the "Projects" section.
-// featured: true  -> shown as a large case study (keep this to the four strongest projects)
+// featured: true  -> shown as a large case study (keep this to the strongest projects)
 // featured: false -> shown in the compact list below
 // Workplace projects contain no confidential data or screenshots.
 
@@ -53,6 +53,34 @@ export const projects: Project[] = [
     links: [{ label: "Code, data and documentation", href: "https://github.com/Sohrabrana/supply-chain-sql-analysis" }],
   },
   {
+    id: "atliq-excel-sales-finance",
+    title: "Sales and P&L reports for a hardware company (AtliQ)",
+    context: "Portfolio project, Codebasics Excel course",
+    kind: "portfolio",
+    period: "2026",
+    featured: true,
+    tags: ["Excel"],
+    summary:
+      "AtliQ Hardware, the made-up company in the Codebasics Excel course, sells computer hardware to 67 customers in 23 markets and grew fast. How are customers, markets and profit developing, and where does the company miss its targets?",
+    built: [
+      "Loaded all CSV files from one folder with Power Query and cleaned them: fixed typos in customer names, replaced \"nan\" regions with NA and turned negative quantities positive.",
+      "Built a date table for AtliQ's September-to-August fiscal year and a Power Pivot data model linking sales to customers, products, markets and dates.",
+      "Wrote DAX measures and built four pivot table reports with conditional formatting: customer performance, market vs target, P&L by year and P&L by month.",
+      "Presented the results and four recommendations in an 11-slide deck.",
+    ],
+    outcomes: [
+      "Net sales tripled to $598.9M in FY2021, but gross margin fell from 41.4% (FY2019) to 36.4%.",
+      "All 23 markets missed their FY2021 target: $54.9M (8.4%) below plan, led by Poland, Canada and Spain.",
+      "Amazon is the biggest customer with 13.7% of sales; AtliQ's own stores bring 19.1%.",
+      "November and December brought 25% of the year's sales.",
+    ],
+    tools: ["Excel", "Power Query", "Power Pivot", "DAX", "Pivot tables", "PowerPoint"],
+    links: [
+      { label: "Excel file, slides and write-up", href: "https://github.com/Sohrabrana/atliq-sales-finance-excel" },
+      { label: "Slides (PDF)", href: "https://github.com/Sohrabrana/atliq-sales-finance-excel/blob/main/AtliQ_Sales_Finance_Analytics.pdf" },
+    ],
+  },
+  {
     id: "continental-engineering-reporting",
     title: "Engineering reporting across 8 projects",
     context: "Continental, internship",
@@ -98,28 +126,6 @@ export const projects: Project[] = [
     note: "Thesis title: \"Enabling Microsoft Copilot Adoption Across Uniper: The Role of the Transformation & Excellence Team in Driving AI Value Creation\".",
   },
 
-  {
-    id: "atliq-excel-sales-finance",
-    title: "Sales and P&L reports for a hardware company (AtliQ)",
-    context: "Portfolio project, Codebasics course data",
-    kind: "portfolio",
-    period: "2026",
-    featured: false,
-    tags: ["Excel"],
-    summary:
-      "Customer, market-vs-target and P&L reports for FY2019 to FY2021 for AtliQ Hardware, the made-up company in the Codebasics Excel course (67 customers, 23 markets). Power Query loads and cleans the CSV files from one folder, Power Pivot holds the data model with a fiscal-year date table, and DAX measures feed the pivot tables.",
-    built: [],
-    outcomes: [
-      "Net sales tripled to $598.9M in FY2021, but gross margin fell from 41.4% (FY2019) to 36.4%.",
-      "All 23 markets missed their FY2021 target: $54.9M (8.4%) below plan.",
-      "November and December brought 25% of the year's sales.",
-    ],
-    tools: ["Excel", "Power Query", "Power Pivot", "DAX", "Pivot tables"],
-    links: [
-      { label: "GitHub", href: "https://github.com/Sohrabrana/atliq-sales-finance-excel" },
-      { label: "Slides (PDF)", href: "https://github.com/Sohrabrana/atliq-sales-finance-excel/blob/main/AtliQ_Sales_Finance_Analytics.pdf" },
-    ],
-  },
   {
     id: "copilot-knowledge-hub",
     title: "AI knowledge hub with a Copilot Studio agent",
