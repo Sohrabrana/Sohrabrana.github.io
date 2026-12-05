@@ -30,6 +30,7 @@ export const certifications: Certification[] = [
     title: "Excel: Mother of Business Intelligence",
     issuer: "Codebasics",
     date: "2026-12",
+    url: "https://codebasics.io/certificate/CB-51-56619",
     documentOnFile: true,
     note: "Certificate ID CB-51-56619",
     image: {
