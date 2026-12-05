@@ -95,14 +95,18 @@ export function Projects({ projects, tags }: { projects: Project[]; tags: Projec
                       </ul>
                     )}
                     <p className="mt-2 text-sm text-muted">{p.tools.join(", ")}</p>
-                    {p.links?.map((l) => (
-                      <a key={l.href} href={l.href} target="_blank" rel="noopener" className="mt-2 inline-flex items-center gap-1.5 text-[0.95rem] font-medium text-route hover:underline">
-                        <GitHubIcon className="size-4" />
-                        {l.label}
-                        <ArrowUpRight className="size-3.5" aria-hidden="true" />
-                        <span className="sr-only">(opens in a new tab)</span>
-                      </a>
-                    ))}
+                    {p.links && (
+                      <div className="mt-2 flex flex-wrap gap-x-5 gap-y-1">
+                        {p.links.map((l) => (
+                          <a key={l.href} href={l.href} target="_blank" rel="noopener" className="inline-flex items-center gap-1.5 text-[0.95rem] font-medium text-route hover:underline">
+                            <GitHubIcon className="size-4" />
+                            {l.label}
+                            <ArrowUpRight className="size-3.5" aria-hidden="true" />
+                            <span className="sr-only">(opens in a new tab)</span>
+                          </a>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 </motion.li>
               ))}

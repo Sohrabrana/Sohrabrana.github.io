@@ -27,6 +27,20 @@ export const education: Education[] = [
 // documentOnFile: true = the certificate document itself was checked.
 export const certifications: Certification[] = [
   {
+    title: "Excel: Mother of Business Intelligence",
+    issuer: "Codebasics",
+    date: "2026-12",
+    documentOnFile: true,
+    note: "Certificate ID CB-51-56619",
+    image: {
+      src: "/certificates/codebasics-excel-mother-of-bi.jpg",
+      thumb: "/certificates/codebasics-excel-mother-of-bi-thumb.jpg",
+      width: 1093,
+      height: 774,
+      alt: "Codebasics certificate of completion for Excel: Mother of Business Intelligence, Sohrab Rana, 5 December 2026, certificate ID CB-51-56619",
+    },
+  },
+  {
     title: "McKinsey Forward Program",
     issuer: "McKinsey.org",
     date: "2026-08",

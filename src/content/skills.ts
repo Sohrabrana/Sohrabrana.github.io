@@ -11,7 +11,7 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       { name: "Power BI Desktop & Service", evidence: "Uniper, Continental, 4 portfolio projects" },
       { name: "DAX", evidence: "Uniper, Continental, supply chain project (20 measures)" },
-      { name: "Power Query", evidence: "Uniper, Continental" },
+      { name: "Power Query", evidence: "Uniper, Continental, AtliQ Excel project" },
       { name: "Data modeling (star schema)", evidence: "Continental, supply chain project" },
       { name: "KPI dashboards and automated refresh", evidence: "Uniper" },
       { name: "Data visualization", evidence: "All dashboard work" },
@@ -24,7 +24,7 @@ export const skillGroups: SkillGroup[] = [
     skills: [
       { name: "SQL (MySQL)", evidence: "Continental data sources, 3 SQL portfolio projects" },
       { name: "SAP ERP data", evidence: "Continental; SAP University Alliances certificate" },
-      { name: "Excel, advanced (VBA, macros, pivot tables)", evidence: "Continental, Uniper" },
+      { name: "Excel, advanced (VBA, macros, pivot tables, Power Pivot)", evidence: "Continental, Uniper, AtliQ Excel project" },
       { name: "SharePoint and JIRA as data sources", evidence: "Continental, Uniper" },
       { name: "KNIME", evidence: "Continental" },
       { name: "Python", evidence: "Synthetic data generation in portfolio projects" },

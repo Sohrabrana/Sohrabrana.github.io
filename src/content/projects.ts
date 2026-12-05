@@ -99,6 +99,28 @@ export const projects: Project[] = [
   },
 
   {
+    id: "atliq-excel-sales-finance",
+    title: "Sales and P&L reports for a hardware company (AtliQ)",
+    context: "Portfolio project, Codebasics course data",
+    kind: "portfolio",
+    period: "2026",
+    featured: false,
+    tags: ["Excel"],
+    summary:
+      "Customer, market-vs-target and P&L reports for FY2019 to FY2021 for AtliQ Hardware, the made-up company in the Codebasics Excel course (67 customers, 23 markets). Power Query loads and cleans the CSV files from one folder, Power Pivot holds the data model with a fiscal-year date table, and DAX measures feed the pivot tables.",
+    built: [],
+    outcomes: [
+      "Net sales tripled to $598.9M in FY2021, but gross margin fell from 41.4% (FY2019) to 36.4%.",
+      "All 23 markets missed their FY2021 target: $54.9M (8.4%) below plan.",
+      "November and December brought 25% of the year's sales.",
+    ],
+    tools: ["Excel", "Power Query", "Power Pivot", "DAX", "Pivot tables"],
+    links: [
+      { label: "GitHub", href: "https://github.com/Sohrabrana/atliq-sales-finance-excel" },
+      { label: "Slides (PDF)", href: "https://github.com/Sohrabrana/atliq-sales-finance-excel/blob/main/AtliQ_Sales_Finance_Analytics.pdf" },
+    ],
+  },
+  {
     id: "copilot-knowledge-hub",
     title: "AI knowledge hub with a Copilot Studio agent",
     context: "Uniper, working student",
